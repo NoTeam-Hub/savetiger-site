@@ -1,0 +1,133 @@
+<footer class="footer">
+  <section class="support" aria-labelledby="support-title">
+    <div class="wrap">
+      <details class="legal-item support-fold" id="support">
+        <summary><svg class="legal-paw" viewBox="0 0 64 64" aria-hidden="true"><use href="#paw" width="64" height="64"/></svg>Support this site</summary>
+        <div class="support-body">
+      <div class="support-card">
+        <svg class="support-paw" viewBox="0 0 64 64" aria-hidden="true"><use href="#paw" width="64" height="64"/></svg>
+        <div class="support-copy">
+          <p class="eyebrow">Support this site</p>
+          <h2 id="support-title">Keep the stripes alive</h2>
+          <p>This site is free, with no ads and no sign-up. If it's useful, a small tip helps cover its upkeep. Totally optional.</p>
+          <p class="support-note">Tips go to the site's maintainer, not to a conservation charity. To help tigers directly, see the organisations under <a href="{{HOME}}#action">Take action</a>.</p>
+          <p class="support-maker">Also from the maker of this site: <a href="https://tinywebapps.in/" target="_blank" rel="noopener">Tiny Web Apps</a>, free, private tools that run in your browser. It is a separate website, and nothing from this site is shared with it.</p>
+        </div>
+        <div class="support-qr">
+          <div class="qr-frame">
+            <picture><source type="image/webp" srcset="{{ASSET_BASE}}assets/support-upi.webp"><img id="upi-qr" src="{{ASSET_BASE}}assets/support-upi.png" width="168" height="168" loading="lazy" decoding="async" alt="UPI QR code to support Save the Tigers"></picture>
+            <p class="qr-missing" hidden>QR code unavailable right now.</p>
+          </div>
+          <p class="qr-label">SCAN WITH ANY UPI APP</p>
+          <button type="button" class="tip-btn" id="tip-sent">&#9829; I've sent a tip</button>
+        </div>
+      </div>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="share" aria-labelledby="share-title">
+    <div class="wrap">
+      <h2 id="share-title">Share this page</h2>
+      <p class="share-sub">Every share helps more people notice India's tigers.</p>
+      <div class="share-row">
+        <a class="share-btn" data-share="whatsapp" href="https://wa.me/?text=SAVE%20THE%20TIGERS" target="_blank" rel="noopener noreferrer" aria-label="Share on WhatsApp">
+          <span class="paw-wrap">
+            <svg class="paw-bg" viewBox="0 0 64 64" aria-hidden="true"><use href="#paw-plain" width="64" height="64"/></svg>
+            <svg class="paw-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path transform="translate(7 7) scale(.42)" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="currentColor" stroke="none"/></svg>
+          </span>
+          <span class="share-label">WhatsApp</span>
+        </a>
+        <a class="share-btn" data-share="x" href="https://x.com/intent/post?text=SAVE%20THE%20TIGERS" target="_blank" rel="noopener noreferrer" aria-label="Share on X">
+          <span class="paw-wrap">
+            <svg class="paw-bg" viewBox="0 0 64 64" aria-hidden="true"><use href="#paw-plain" width="64" height="64"/></svg>
+            <svg class="paw-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5l14 15M19 4.5l-14 15" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+          </span>
+          <span class="share-label">X</span>
+        </a>
+        <a class="share-btn" data-share="instagram" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Copy link and open Instagram">
+          <span class="paw-wrap">
+            <svg class="paw-bg" viewBox="0 0 64 64" aria-hidden="true"><use href="#paw-plain" width="64" height="64"/></svg>
+            <svg class="paw-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor" stroke="none"/></svg>
+          </span>
+          <span class="share-label">Instagram</span>
+        </a>
+        <a class="share-btn" data-share="email" href="mailto:?subject=SAVE%20THE%20TIGERS" aria-label="Share by email">
+          <span class="paw-wrap">
+            <svg class="paw-bg" viewBox="0 0 64 64" aria-hidden="true"><use href="#paw-plain" width="64" height="64"/></svg>
+            <svg class="paw-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="currentColor" stroke="none"/></svg>
+          </span>
+          <span class="share-label">Email</span>
+        </a>
+      </div>
+      <p class="share-status" id="share-status" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="legal" aria-labelledby="legal-title">
+    <div class="wrap">
+      <h2 id="legal-title">Legal &amp; policies</h2>
+      <p class="legal-updated">Last updated: 23 November 2026</p>
+
+      <div class="legal-docs">
+        <a class="legal-doc" href="/privacy-policy/"><b>Privacy Policy</b><span>No accounts, no cookies, no tracking. What little technical data is processed.</span></a>
+        <a class="legal-doc" href="/terms/"><b>Terms of Use &amp; Disclaimers</b><span>Non-affiliation, data and map disclaimers, tips, wallpaper and sticker licence.</span></a>
+      </div>
+
+      <details class="legal-item" id="copyright" name="legal">
+        <summary><svg class="legal-paw" viewBox="0 0 64 64" aria-hidden="true"><use href="#paw" width="64" height="64"/></svg>Copyright &amp; credits</summary>
+        <div class="legal-body">
+          <p>&copy; <span class="year-copy">2026</span> SAVE THE TIGERS. All rights reserved, except where stated below.</p>
+          <ul>
+            <li>The logo, paw graphics and page design are original to this site.</li>
+            <li>Tiger population figures are taken from the All India Tiger Estimation as published by the Government of India. Other figures are cited in the Sources section. Facts and official statistics are used for information, with attribution.</li>
+            <li>News headlines in the "Tiger news from India" section are the property of the publishers named on each card and are gathered through public <a href="https://news.google.com/" target="_blank" rel="noopener noreferrer">Google News</a> search results. Only the headline, publisher name, date and link are shown.</li>
+            <li>State outlines on the maps are adapted from the MapSVG India map as packaged in <a href="https://www.npmjs.com/package/@svg-maps/india" target="_blank" rel="noopener noreferrer">@svg-maps/india</a>, licensed under <a href="{{MAP_CREDIT_URL}}" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. Changes: simplified and recoloured.</li>
+            <li><a href="https://tinywebapps.in/" target="_blank" rel="noopener">Tiny Web Apps</a> is a separate website by the same maker. It is not a conservation organisation.</li>
+            <li>This site uses no third-party photographs or fonts, and no advertising trackers.</li>
+            <li>If you believe something on this site infringes your rights, please tell us through the Contact section and we will look into it promptly.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="legal-item" id="contact" name="legal">
+        <summary><svg class="legal-paw" viewBox="0 0 64 64" aria-hidden="true"><use href="#paw" width="64" height="64"/></svg>Contact</summary>
+        <div class="legal-body">
+          <p>For questions, corrections, privacy requests or copyright concerns, email <a href="mailto:ashish.narayann@gmail.com">ashish.narayann@gmail.com</a>.</p>
+          <p>To report poaching or illegal wildlife trade, don't write to us. Contact the authorities listed under "Take action" or your local forest department.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <div class="wrap foot-in">
+    <a class="brand" href="#top" aria-label="Save the Tigers — back to top">
+      <svg class="brand-mark" viewBox="0 0 92 72" aria-hidden="true">
+        <use href="#paw" x="0" y="6" width="64" height="64"/>
+        <use href="#paw" x="52" y="0" width="36" height="36" opacity=".3" transform="rotate(18 70 18)"/>
+      </svg>
+      <span class="brand-text"><svg class="brand-eyes" viewBox="-20 -25 610 185" aria-hidden="true"><use href="#eyes" width="610" height="185"/></svg><small>SAVE THE</small><strong>TIGERS</strong></span>
+    </a>
+    <div class="foot-meta">
+      <p><a class="copy-link" href="/">&copy; <span id="year">{{YEAR}}</span> Save The Tigers</a></p>
+      <nav class="legal-links" aria-label="Legal">
+        <a href="/wallpapers/">Wallpapers</a>
+        <a href="/terms/#disclaimers">Disclaimer</a>
+        <a href="/privacy-policy/">Privacy</a>
+        <a href="/terms/">Terms</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <!--if:counter-->
+      <p class="visits" id="visit-counter" data-gc="{{GC_CODE}}" title="Privacy-friendly view counter. No cookies." hidden><svg class="visit-paw" viewBox="0 0 64 64" aria-hidden="true"><use href="#paw" width="64" height="64"/></svg><span id="visit-count"></span> views</p>
+      <!--endif:counter-->
+    </div>
+  </div>
+</footer>
+
+<dialog id="thanks" class="thanks" aria-labelledby="thanks-title">
+  <svg class="thanks-paw" viewBox="0 0 64 64" aria-hidden="true"><use href="#paw" width="64" height="64"/></svg>
+  <h2 id="thanks-title">Thank you, truly.</h2>
+  <p>Your tip helps keep this site online and free for everyone. Every visit, share and sticker helps more people notice India's tigers too.</p>
+  <button type="button" class="btn btn-primary" id="thanks-close">Close</button>
+</dialog>

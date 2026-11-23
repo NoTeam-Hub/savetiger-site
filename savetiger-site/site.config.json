@@ -1,0 +1,179 @@
+{
+  "siteUrl": "https://savethetiger.site",
+  "siteName": "Save The Tigers",
+  "lang": "en-IN",
+  "locale": "en_IN",
+  "themeColor": "#0B130E",
+  "goatcounterCode": "savethetiger",
+  "ogImage": "/assets/og-image.jpg",
+  "ogImageAlt": "SAVE THE TIGERS: 3,682 wild tigers in India (2022 estimate)",
+  "pages": [
+    {
+      "path": "/",
+      "src": "index.html",
+      "out": "index.html",
+      "assetBase": "",
+      "title": "Save the Tigers | Tiger Conservation in India",
+      "ogTitle": "Save the Tigers: India's wild tigers, the facts and how to help",
+      "description": "India's official tiger census numbers, the threats tigers still face, and practical ways to help protect wild tigers. Free, ad-free, no sign-up.",
+      "ogType": "website",
+      "indexable": true,
+      "schema": "home"
+    },
+    {
+      "path": "/maps/",
+      "src": "pages/maps.html",
+      "out": "maps/index.html",
+      "assetBase": "/",
+      "title": "Tiger Maps of India | Save The Tigers",
+      "ogTitle": "Tiger maps of India: reserves, population by state and landscapes",
+      "description": "Explore India's tigers on maps: all tiger reserves, official population estimates by state from 2006 to 2022, and the five tiger landscapes.",
+      "ogType": "website",
+      "indexable": true,
+      "schema": "map",
+      "section": "maps",
+      "maps": true,
+      "breadcrumb": [],
+      "crumbName": "Maps"
+    },
+    {
+      "path": "/tiger-reserves-india/",
+      "src": "pages/reserves.html",
+      "out": "tiger-reserves-india/index.html",
+      "assetBase": "/",
+      "title": "Tiger Reserves of India Map (All 58) | Save The Tigers",
+      "ogTitle": "Map of India's 58 tiger reserves",
+      "description": "Interactive map and table of India's 58 tiger reserves: state, year notified and area. Filter by state. Free, ad-free and built from public records.",
+      "ogType": "website",
+      "indexable": true,
+      "schema": "map",
+      "section": "maps",
+      "maps": true,
+      "breadcrumb": [
+        {
+          "name": "Maps",
+          "path": "/maps/"
+        }
+      ],
+      "crumbName": "Tiger reserves"
+    },
+    {
+      "path": "/tiger-population-by-state/",
+      "src": "pages/population.html",
+      "out": "tiger-population-by-state/index.html",
+      "assetBase": "/",
+      "title": "Tigers in Each Indian State, 2006 to 2022 | Save The Tigers",
+      "ogTitle": "How many tigers are in each Indian state? Map, 2006 to 2022",
+      "description": "Map of estimated wild tigers in every Indian state for 2006, 2010, 2014, 2018 and 2022, from the official All India Tiger Estimation.",
+      "ogType": "website",
+      "indexable": true,
+      "schema": "map",
+      "section": "maps",
+      "maps": true,
+      "breadcrumb": [
+        {
+          "name": "Maps",
+          "path": "/maps/"
+        }
+      ],
+      "crumbName": "Tigers by state",
+      "dataset": {
+        "name": "Estimated wild tigers by Indian state, 2006 to 2022",
+        "description": "State-wise estimates from the All India Tiger Estimation (2006, 2010, 2014, 2018, 2022) as published by the Government of India.",
+        "source": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/nov/doc20241125451801.pdf"
+      }
+    },
+    {
+      "path": "/tiger-landscapes-india/",
+      "src": "pages/landscapes.html",
+      "out": "tiger-landscapes-india/index.html",
+      "assetBase": "/",
+      "title": "Tiger Landscapes of India Map | Save The Tigers",
+      "ogTitle": "India's five tiger landscapes, mapped, with 2022 totals",
+      "description": "See India's five tiger landscapes on a map, from the Shivalik-Gangetic plain to the Sundarbans, with official 2022 totals and growth since 2006.",
+      "ogType": "website",
+      "indexable": true,
+      "schema": "map",
+      "section": "maps",
+      "maps": true,
+      "breadcrumb": [
+        {
+          "name": "Maps",
+          "path": "/maps/"
+        }
+      ],
+      "crumbName": "Tiger landscapes",
+      "dataset": {
+        "name": "Estimated wild tigers by landscape, 2006 to 2022",
+        "description": "Landscape-wise estimates from the All India Tiger Estimation as published by the Government of India.",
+        "source": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/nov/doc20241125451801.pdf"
+      }
+    },
+    {
+      "path": "/tiger-census-2026/",
+      "src": "pages/census.html",
+      "out": "tiger-census-2026/index.html",
+      "assetBase": "/",
+      "title": "India Tiger Census 2026: What to Expect | Save The Tigers",
+      "ogTitle": "India's 2026 tiger census: how it works and what to expect",
+      "description": "India's sixth national tiger count is under way. How the estimate works, what has been reported, when results may come, and what the numbers will mean.",
+      "ogType": "article",
+      "indexable": true,
+      "schema": "map",
+      "breadcrumb": [],
+      "crumbName": "Tiger census 2026"
+    },
+    {
+      "path": "/wallpapers/",
+      "src": "pages/wallpapers.html",
+      "out": "wallpapers/index.html",
+      "assetBase": "/",
+      "title": "Free Tiger Wallpapers: Phone and Desktop | Save The Tigers",
+      "ogTitle": "Free tiger wallpapers for phone and desktop",
+      "description": "Download ten free original tiger wallpapers for your phone and desktop, in 1440×3200 and 3840×2160. Made for tiger awareness in India.",
+      "ogType": "website",
+      "indexable": true,
+      "schema": "map",
+      "breadcrumb": [],
+      "crumbName": "Tiger wallpapers"
+    },
+    {
+      "assetBase": "/",
+      "ogType": "website",
+      "indexable": true,
+      "schema": "map",
+      "breadcrumb": [],
+      "path": "/privacy-policy/",
+      "src": "pages/privacy.html",
+      "out": "privacy-policy/index.html",
+      "title": "Privacy Policy | Save The Tigers",
+      "ogTitle": "Privacy Policy",
+      "description": "How savethetiger.site handles data: no accounts, no cookies and no tracking, with a cookie-free visitor counter. Effective 23 November 2026.",
+      "crumbName": "Privacy Policy"
+    },
+    {
+      "assetBase": "/",
+      "ogType": "website",
+      "indexable": true,
+      "schema": "map",
+      "breadcrumb": [],
+      "path": "/terms/",
+      "src": "pages/terms.html",
+      "out": "terms/index.html",
+      "title": "Terms of Use & Disclaimers | Save The Tigers",
+      "ogTitle": "Terms of Use & Disclaimers",
+      "description": "Terms of use and disclaimers for savethetiger.site: independent awareness project, data and map disclaimers, tips, and wallpaper and sticker licence.",
+      "crumbName": "Terms of Use & Disclaimers"
+    },
+    {
+      "path": "/404.html",
+      "src": "404.html",
+      "out": "404.html",
+      "assetBase": "/",
+      "title": "Page not found | Save The Tigers",
+      "description": "This page could not be found. Head back to the Save The Tigers home page.",
+      "indexable": false,
+      "schema": null
+    }
+  ]
+}
