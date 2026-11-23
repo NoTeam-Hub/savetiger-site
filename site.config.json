@@ -138,34 +138,6 @@
       "crumbName": "Tiger wallpapers"
     },
     {
-      "assetBase": "/",
-      "ogType": "website",
-      "indexable": true,
-      "schema": "map",
-      "breadcrumb": [],
-      "path": "/privacy-policy/",
-      "src": "pages/privacy.html",
-      "out": "privacy-policy/index.html",
-      "title": "Privacy Policy | Save The Tigers",
-      "ogTitle": "Privacy Policy",
-      "description": "How savethetiger.site handles data: no accounts, no cookies and no tracking, with a cookie-free visitor counter. Effective 23 November 2026.",
-      "crumbName": "Privacy Policy"
-    },
-    {
-      "assetBase": "/",
-      "ogType": "website",
-      "indexable": true,
-      "schema": "map",
-      "breadcrumb": [],
-      "path": "/terms/",
-      "src": "pages/terms.html",
-      "out": "terms/index.html",
-      "title": "Terms of Use & Disclaimers | Save The Tigers",
-      "ogTitle": "Terms of Use & Disclaimers",
-      "description": "Terms of use and disclaimers for savethetiger.site: independent awareness project, data and map disclaimers, tips, and wallpaper and sticker licence.",
-      "crumbName": "Terms of Use & Disclaimers"
-    },
-    {
       "path": "/404.html",
       "src": "404.html",
       "out": "404.html",
