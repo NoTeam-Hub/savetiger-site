@@ -242,7 +242,7 @@ a.link-card:hover { transform: translateY(-3px); border-color: var(--amber); col
 
 /* COLLAPSIBLE SUPPORT, COPYRIGHT LINK, VIEW COUNTER */
 .support-fold { margin-bottom: 0; }
-.support-body { padding: 4px 14px 16px; }
+.support-body { padding: 0; }
 .support-body .support-card { margin: 0; }
 .copy-link { color: var(--muted); text-decoration: none; display: inline-block; padding: 4px 0; }
 .copy-link:hover { color: var(--amber); }
