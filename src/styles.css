@@ -395,3 +395,15 @@ h1.ph { font-size: clamp(2rem, 5vw, 3.2rem); max-width: 22ch; }
 .support-intl { grid-column: auto; align-content: center; }
 .coffee-btn { max-width: none; }
 @media (max-width: 900px) { .support-card { grid-template-columns: 1fr; } .support-left { flex-direction: column; } .support-left .support-qr { order: 0; } }
+
+/* New Year greeting (temporary, 1-10 Jan 2027) */
+.ny-canvas { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 60; }
+.ny-greet { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); z-index: 61; display: flex; align-items: center; gap: 12px; max-width: min(560px, calc(100% - 24px)); padding: 12px 14px 12px 18px; border: 1px solid var(--amber); border-radius: 999px; background: rgba(10,22,16,.94); color: var(--text); font-size: 14px; line-height: 1.4; box-shadow: 0 10px 30px rgba(0,0,0,.4); animation: ny-in .5s ease both; transition: opacity .5s, transform .5s; }
+.ny-greet strong { color: var(--amber); }
+.ny-emoji { font-size: 22px; flex: none; }
+.ny-x { flex: none; width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--line); background: transparent; color: var(--text); font-size: 18px; line-height: 1; cursor: pointer; }
+.ny-x:hover { border-color: var(--amber); color: var(--amber); }
+.ny-greet.ny-out { opacity: 0; transform: translate(-50%, 12px); }
+@keyframes ny-in { from { opacity: 0; transform: translate(-50%, 16px); } }
+@media (prefers-reduced-motion: reduce) { .ny-greet { animation: none; } }
+@media (max-width: 520px) { .ny-greet { border-radius: 18px; font-size: 13px; } }

@@ -396,3 +396,86 @@
     thanks.addEventListener('click', function (e) { if (e.target === thanks) closeThanks(); });
   }
 })();
+
+/* Happy New Year 2027 sprinkles: shown only 1-10 January 2027 (India time). No cookies or storage. */
+(function () {
+  var ist = new Date(Date.now() + 330 * 60000);
+  var ymd = ist.getUTCFullYear() * 10000 + (ist.getUTCMonth() + 1) * 100 + ist.getUTCDate();
+  if (ymd < 20270101 || ymd > 20270110) return;
+
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  var bar = document.createElement('div');
+  bar.className = 'ny-greet';
+  bar.setAttribute('role', 'status');
+  bar.innerHTML = '<span class="ny-emoji" aria-hidden="true">&#127878;</span><span><strong>Happy New Year 2027!</strong> May it be a roaring one for India\u2019s tigers and for you.</span>';
+  var x = document.createElement('button');
+  x.type = 'button';
+  x.className = 'ny-x';
+  x.setAttribute('aria-label', 'Close greeting');
+  x.innerHTML = '&times;';
+  bar.appendChild(x);
+  document.body.appendChild(bar);
+  function hide() { bar.classList.add('ny-out'); setTimeout(function () { if (bar.parentNode) bar.parentNode.removeChild(bar); }, 500); }
+  x.addEventListener('click', hide);
+  setTimeout(hide, 14000);
+
+  if (reduce) return;
+  var cv = document.createElement('canvas');
+  cv.className = 'ny-canvas';
+  cv.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(cv);
+  var ctx = cv.getContext('2d');
+  if (!ctx) return;
+  var W = 0, H = 0, dpr = Math.min(window.devicePixelRatio || 1, 2);
+  function size() {
+    W = window.innerWidth; H = window.innerHeight;
+    cv.width = W * dpr; cv.height = H * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  size();
+  window.addEventListener('resize', size);
+  var colors = ['#FF9A1F', '#FF6B1A', '#FFD08A', '#FFF3DC', '#F5C542', '#7FD6A0'];
+  var n = W < 600 ? 70 : 130, parts = [], i;
+  for (i = 0; i < n; i++) {
+    parts.push({
+      x: Math.random() * W, y: -Math.random() * H * 0.9 - 10,
+      w: 5 + Math.random() * 6, h: 3 + Math.random() * 5,
+      vy: 1.1 + Math.random() * 1.8, vx: -0.6 + Math.random() * 1.2,
+      r: Math.random() * 6.28, vr: -0.1 + Math.random() * 0.2,
+      c: colors[(Math.random() * colors.length) | 0],
+      star: Math.random() < 0.18, s: Math.random() * 6.28
+    });
+  }
+  var start = performance.now(), DUR = 11000, raf;
+  function star(p) {
+    var r = p.w * 0.9;
+    ctx.beginPath();
+    for (var k = 0; k < 8; k++) {
+      var a = k * Math.PI / 4, rr = k % 2 ? r * 0.4 : r;
+      ctx.lineTo(Math.cos(a) * rr, Math.sin(a) * rr);
+    }
+    ctx.closePath(); ctx.fill();
+  }
+  function frame(t) {
+    var el = t - start;
+    ctx.clearRect(0, 0, W, H);
+    var alive = 0;
+    for (var j = 0; j < parts.length; j++) {
+      var p = parts[j];
+      p.s += 0.03; p.x += p.vx + Math.sin(p.s) * 0.6; p.y += p.vy; p.r += p.vr;
+      if (el < DUR - 3000 && p.y > H + 10) { p.y = -10; p.x = Math.random() * W; }
+      if (p.y > H + 10) continue;
+      alive++;
+      ctx.save();
+      ctx.translate(p.x, p.y); ctx.rotate(p.r);
+      ctx.globalAlpha = el > DUR - 2000 ? Math.max(0, (DUR - el) / 2000) : 1;
+      ctx.fillStyle = p.c;
+      if (p.star) star(p); else ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+      ctx.restore();
+    }
+    if (el < DUR && alive) raf = requestAnimationFrame(frame);
+    else { window.removeEventListener('resize', size); if (cv.parentNode) cv.parentNode.removeChild(cv); }
+  }
+  raf = requestAnimationFrame(frame);
+})();
