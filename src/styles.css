@@ -386,3 +386,12 @@ h1.ph { font-size: clamp(2rem, 5vw, 3.2rem); max-width: 22ch; }
 .qr-phone { display: none; }
 @media (hover: none) and (pointer: coarse) { .qr-phone { display: inline; } }
 @media (max-width: 720px) { .support-intl { justify-items: center; text-align: center; } }
+
+.support-card { grid-template-columns: minmax(0,1.5fr) minmax(280px,1fr); align-items: stretch; }
+.support-left { display: flex; gap: 28px; align-items: center; min-width: 0; }
+.support-left .support-qr { order: -1; flex: none; }
+.support-left .qr-frame { width: 168px; height: 168px; padding: 10px; }
+.support-left .qr-label { text-align: center; max-width: 200px; line-height: 1.5; }
+.support-intl { grid-column: auto; align-content: center; }
+.coffee-btn { max-width: none; }
+@media (max-width: 900px) { .support-card { grid-template-columns: 1fr; } .support-left { flex-direction: column; } .support-left .support-qr { order: 0; } }
