@@ -375,3 +375,4 @@ h1.ph { font-size: clamp(2rem, 5vw, 3.2rem); max-width: 22ch; }
 
 .tip-pay { display: none; text-decoration: none; background: var(--amber); color: #1a0d02; margin-bottom: 8px; }
 @media (hover: none) and (pointer: coarse) { .tip-pay { display: inline-block; } }
+.tip-coffee { display: inline-block; text-decoration: none; margin-bottom: 8px; }
