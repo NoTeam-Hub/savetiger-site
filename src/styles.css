@@ -376,3 +376,13 @@ h1.ph { font-size: clamp(2rem, 5vw, 3.2rem); max-width: 22ch; }
 .tip-pay { display: none; text-decoration: none; background: var(--amber); color: #1a0d02; margin-bottom: 8px; }
 @media (hover: none) and (pointer: coarse) { .tip-pay { display: inline-block; } }
 .tip-coffee { display: inline-block; text-decoration: none; margin-bottom: 8px; }
+.support-intl { grid-column: 1 / -1; position: relative; display: grid; gap: 6px; justify-items: start; padding: 22px 24px; border: 1px solid var(--line); border-radius: 16px; background: rgba(255,255,255,.03); }
+.support-intl .eyebrow { margin: 0; font-size: 11px; color: var(--muted); }
+.support-intl h3 { margin: 0; font-size: 1.25rem; }
+.support-intl p { margin: 0; color: var(--muted); }
+.coffee-btn { margin-top: 10px; display: flex; width: 100%; max-width: 420px; justify-content: center; padding: 14px 22px; border-radius: 999px; background: var(--amber); color: #1a0d02; font-weight: 800; text-decoration: none; transition: transform .15s, box-shadow .15s; }
+.coffee-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(255,154,31,.3); }
+.support-intl .intl-note { font-size: 12px; margin-top: 6px; }
+.qr-phone { display: none; }
+@media (hover: none) and (pointer: coarse) { .qr-phone { display: inline; } }
+@media (max-width: 720px) { .support-intl { justify-items: center; text-align: center; } }
